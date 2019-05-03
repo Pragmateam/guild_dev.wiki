@@ -1,0 +1,25 @@
+:books: 
+
+## Refactoring
+
+* [Refactoring, Second Edition](https://martinfowler.com/articles/refactoring-2nd-ed.html) - 
+[@rodolfoprr](https://github.com/rodolfoprr)
+
+## REST
+
+* [REST in Practice: Hypermedia and Systems Architecture](https://www.amazon.com/REST-Practise-Jim-Webber/dp/0596805829)
+* [Building Hypermedia APIs with HTML5 and Node](http://shop.oreilly.com/product/0636920020530.do)
+* [RESTful Web Clients](http://shop.oreilly.com/product/0636920037958.do)
+
+## Architecture
+
+* [Clean Architecture: A Craftsman's Guide to Software Structure and Design](https://www.amazon.com.au/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164/ref=pd_bxgy_14_img_2/355-8481940-0924047?_encoding=UTF8&pd_rd_i=0134494164&pd_rd_r=e49300e5-6d6e-11e9-9183-a584ee82eab0&pd_rd_w=wpnZI&pd_rd_wg=75SEP&pf_rd_p=63390b01-7655-4bae-8985-6d47b36485a2&pf_rd_r=T1SWT05NS9NFS228YR27&psc=1&refRID=T1SWT05NS9NFS228YR27) - 
+[@ronaldotijucas](https://github.com/ronaldotijucas)
+* [Domain-Driven Design Distilled](https://www.goodreads.com/book/show/28602719-domain-driven-design-distilled) - 
+[@balestrinc](https://github.com/balestrinc)
+
+## Career
+
+* [The Clean Coder: A Code of Conduct for Professional Programmers](https://www.google.com/url?q=https%3A%2F%2Fwww.amazon.com%2FClean-Coder-Conduct-Professional-Programmers%2Fdp%2F0137081073&sa=D&sntz=1&usg=AFQjCNEwoOgQPVwBPvIQobOlt56keCTOYA) - 
+[@rodolfoprr](https://github.com/rodolfoprr)
+* [Nonviolent Communication: A Language of Life](https://www.goodreads.com/book/show/71730.Nonviolent_Communication) - @helena
