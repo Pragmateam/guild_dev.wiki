@@ -15,4 +15,4 @@
 * [Kevin Swiber](https://twitter.com/kevinswiber)
 * [Stefan Tilkov](https://twitter.com/stilkov)
 * [Darrel Miller](https://twitter.com/darrel_miller)
-* Jon Moore
+* [Jon Moore](https://twitter.com/jon_moore)
