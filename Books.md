@@ -8,7 +8,8 @@
 ## REST
 
 * [REST in Practice: Hypermedia and Systems Architecture](https://www.amazon.com/REST-Practise-Jim-Webber/dp/0596805829)
-* [Building Hypermedia APIs with HTML5 and Node](http://shop.oreilly.com/product/0636920020530.do)
+* [Building Hypermedia APIs with HTML5 and Node](http://shop.oreilly.com/product/0636920020530.do) - 
+[@ronaldotijucas](https://github.com/ronaldotijucas)
 * [RESTful Web Clients](http://shop.oreilly.com/product/0636920037958.do)
 
 ## Architecture
