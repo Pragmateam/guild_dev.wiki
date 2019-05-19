@@ -1,5 +1,1 @@
-* BrowserStack
-* NordVPN
-* Charles Proxy
-
-Ask about the licences at [#guild_dev](https://pragmateam.slack.com/messages/guild_dev/) channel.
+See [Pragmateam wiki - Licenses](https://sites.google.com/pragmateam.com.au/wiki/licenses?pli=1).
