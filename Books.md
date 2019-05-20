@@ -19,6 +19,13 @@
 * [Domain-Driven Design Distilled](https://www.goodreads.com/book/show/28602719-domain-driven-design-distilled) - 
 [@balestrinc](https://github.com/balestrinc)
 
+## OOP
+
+* [Elegant Objects (Volume 1)](https://www.amazon.com/Elegant-Objects-1-Yegor-Bugayenko/dp/1519166915/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1513891361&sr=1-2&keywords=object+thinking&linkCode=sl1&tag=yegor256com-20&linkId=ae4f4fed3692cc5e8b3f3b6cac4f6014) - 
+[@rodolfoprr](https://github.com/rodolfoprr)
+* [Elegant Objects (Volume 2)](https://www.amazon.com/Elegant-Objects-2-Yegor-Bugayenko/dp/1534908307/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1513894004&sr=1-2&linkCode=sl1&tag=yegor256com-20&linkId=2ec2b281f6a1645b2561ba18f72a6fd7) - 
+[@rodolfoprr](https://github.com/rodolfoprr)
+
 ## Career
 
 * [The Clean Coder: A Code of Conduct for Professional Programmers](https://www.google.com/url?q=https%3A%2F%2Fwww.amazon.com%2FClean-Coder-Conduct-Professional-Programmers%2Fdp%2F0137081073&sa=D&sntz=1&usg=AFQjCNEwoOgQPVwBPvIQobOlt56keCTOYA) - 
