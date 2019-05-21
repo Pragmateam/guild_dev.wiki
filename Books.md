@@ -19,6 +19,10 @@
 * [Domain-Driven Design Distilled](https://www.goodreads.com/book/show/28602719-domain-driven-design-distilled) - 
 [@balestrinc](https://github.com/balestrinc)
 
+## Deployment Patterns
+
+* [Microservice Architecture - Aligning Principles, Practices and Culture](https://www.ca.com/content/dam/ca/us/files/ebook/microservice-architecture-aligning-principles-practices-and-culture.pdf) – By Irakli Nadareishvili, Ronnie Mitra,Matt McLarty & Mike Amundsen
+
 ## OOP
 
 * [Elegant Objects (Volume 1)](https://www.amazon.com/Elegant-Objects-1-Yegor-Bugayenko/dp/1519166915/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1513891361&sr=1-2&keywords=object+thinking&linkCode=sl1&tag=yegor256com-20&linkId=ae4f4fed3692cc5e8b3f3b6cac4f6014) - 
