@@ -18,6 +18,7 @@
 [@ronaldotijucas](https://github.com/ronaldotijucas)
 * [Domain-Driven Design Distilled](https://www.goodreads.com/book/show/28602719-domain-driven-design-distilled) - 
 [@balestrinc](https://github.com/balestrinc)
+* [Distributed Systems for fun & profit](http://book.mixu.net/distsys/single-page.html)
 
 ## Deployment Patterns
 
