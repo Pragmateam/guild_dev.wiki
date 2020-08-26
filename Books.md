@@ -28,6 +28,7 @@
 ### General
 
 * [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.amazon.com.au/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/)
+* [Seven Languages in Seven Weeks](https://www.amazon.com.au/Seven-Languages-Weeks-Pragmatic-Programming/dp/193435659X/)
 
 ### OOP
 
